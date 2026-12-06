@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Inkora</string>
+    <string name="tagline">Your Thoughts. Your Space. Your Connections.</string>
+    <string name="normal_notes_title">Normal Notes</string>
+    <string name="normal_notes_desc">Write, collect and organise your thoughts.</string>
+    <string name="detective_mode_title">Detective Mode</string>
+    <string name="detective_mode_desc">Connect ideas on your investigation board.</string>
+    <string name="developer_credit">Created and Developed by IRTIZAH07.</string>
+</resources>
