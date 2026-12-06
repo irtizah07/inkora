@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/inkora-logo.svg" alt="INKORA — Notes App" width="420" />
+  <img src="public/assets/aistudio/INKORA Smart Notes Landing Page.png" alt="INKORA — Notes App" width="420" />
 </p>
 
 # INKORA
