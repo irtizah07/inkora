@@ -31,13 +31,18 @@ Get the latest version of INKORA for Android.
 
 <br><br>
 
+
 ### Explore INKORA
 
-<a href="https://irtizah07.github.io/inkora/">Website</a>
-&nbsp; · &nbsp;
-<a href="https://github.com/irtizah07/inkora">GitHub Repository</a>
-
-<br>
+<p align="center">
+  <a href="https://irtizah07.github.io/inkora/">
+    <img src="https://img.shields.io/badge/Visit%20Website-1579E6?style=for-the-badge&logo=googlechrome&logoColor=EAF6FF" alt="Visit Website">
+  </a>
+  &nbsp;
+  <a href="https://github.com/irtizah07/inkora">
+    <img src="https://img.shields.io/badge/GitHub%20Repository-0D3E7C?style=for-the-badge&logo=github&logoColor=EAF6FF" alt="GitHub Repository">
+  </a>
+</p>
 
 ---
 
