@@ -48,7 +48,7 @@ h1{margin:26px 0 18px;font-size:clamp(48px,8vw,88px);line-height:.98;letter-spac
 .note{position:absolute;z-index:1;width:116px;padding:13px;border:1px solid rgba(10,31,68,.15);border-radius:11px;background:var(--accent);color:var(--bg);box-shadow:0 8px 22px rgba(0,0,0,.22);font-size:10px;font-weight:750}
 .note span{color:var(--bg)!important;opacity:.72}.note.one{top:25px;left:25px;transform:rotate(-4deg)}.note.two{top:102px;right:25px;transform:rotate(3deg)}.note.three{bottom:18px;left:76px;transform:rotate(2deg)}
 .connector{position:absolute;z-index:0;height:1px;background:var(--accent);opacity:.8;transform-origin:left}.connector.a{width:115px;top:91px;left:115px;transform:rotate(18deg)}.connector.b{width:105px;top:155px;left:120px;transform:rotate(-26deg)}
-.section{padding-top:110px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}
+.screenshots{padding-top:86px}.shot-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:center}.shot-card{margin:0;padding:12px;border:1px solid var(--line);border-radius:26px;background:rgba(21,121,230,.16);box-shadow:0 20px 55px rgba(0,0,0,.24);overflow:hidden}.shot-card img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:17px;background:#080d18}.shot-card figcaption{padding:13px 8px 5px;color:var(--muted);font-size:12px;text-align:center}.shot-card.tall{max-width:460px;justify-self:center}.section{padding-top:110px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:26px}
 .section-head h2{margin:0;font-size:clamp(27px,4vw,38px);letter-spacing:-.06em}.section-head p{max-width:360px;margin:0;color:var(--muted);font-size:13px;line-height:1.8}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
 .card{min-height:172px;padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(21,121,230,.2);box-shadow:0 12px 34px rgba(0,0,0,.13);transition:transform .22s ease,border-color .22s ease}
@@ -61,7 +61,7 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);background:var(--bg)
 .footer{display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--muted);font-size:11px}
 .footer-credit{display:flex;flex-direction:column;gap:6px}.footer-credit strong{color:var(--accent);font-size:12px;letter-spacing:.12em}.footer-credit small{font-size:10px;color:var(--muted)}
 .footer-links{display:flex;gap:20px}.footer a:hover{color:var(--accent)}
-@media(max-width:700px){.wrap{width:min(100% - 30px,var(--width))}header{padding:13px 0}.nav-links{gap:12px}.nav-links a:not(.nav-cta){display:none}main{padding:62px 0 70px}.preview{margin-top:48px;padding:8px;border-radius:22px}.preview-inner{grid-template-columns:1fr;padding:10px;gap:10px}.paper{min-height:145px}.board{min-height:205px}.section{padding-top:76px}.section-head{display:block}.section-head p{margin-top:11px}.grid{grid-template-columns:1fr}.card{min-height:140px}.closing{margin-top:70px;padding:40px 20px}.footer{flex-direction:column;text-align:center}}
+@media(max-width:700px){.wrap{width:min(100% - 30px,var(--width))}header{padding:13px 0}.nav-links{gap:12px}.nav-links a:not(.nav-cta){display:none}main{padding:62px 0 70px}.preview{margin-top:48px;padding:8px;border-radius:22px}.preview-inner{grid-template-columns:1fr;padding:10px;gap:10px}.paper{min-height:145px}.board{min-height:205px}.screenshots{padding-top:66px}.shot-grid{grid-template-columns:1fr;gap:14px}.shot-card.tall{max-width:100%;width:min(100%,520px)}.section{padding-top:76px}.section-head{display:block}.section-head p{margin-top:11px}.grid{grid-template-columns:1fr}.card{min-height:140px}.closing{margin-top:70px;padding:40px 20px}.footer{flex-direction:column;text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important}}
   </style>
 </head>
@@ -90,7 +90,7 @@ footer{padding:26px 0 34px;border-top:1px solid var(--line);background:var(--bg)
       <p class="tiny-note">Android app · Latest release on GitHub</p>
     </section>
 
-    <section class="preview" aria-label="Illustration of notes and detective board">
+    <section class="screenshots" aria-labelledby="screenshots-title">\n      <div class="section-head">\n        <h2 id="screenshots-title">A closer look at INKORA.</h2>\n        <p>A glimpse of the clean workspace, everyday notes, and detective board.</p>\n      </div>\n      <div class="shot-grid">\n        <figure class="shot-card">\n          <img src="assets/screenshots/inkora-home-angle.jpg" alt="INKORA app home screen shown on a phone mockup" loading="lazy">\n          <figcaption>Your thoughts, organised in one calm space.</figcaption>\n        </figure>\n        <figure class="shot-card tall">\n          <img src="assets/screenshots/inkora-home-blue.jpg" alt="INKORA home screen beside a blue phone mockup" loading="lazy">\n          <figcaption>Simple notes. Connected ideas. Less clutter.</figcaption>\n        </figure>\n      </div>\n    </section>\n\n    <section class="preview" aria-label="Illustration of notes and detective board">
       <div class="preview-inner">
         <article class="paper">
           <small>Everyday notes</small>
