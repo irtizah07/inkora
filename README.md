@@ -1,3 +1,5 @@
+![INKORA — Notes App](assets/inkora-logo.svg)
+
 # INKORA
 
 **A calmer space for your thoughts.**
@@ -16,15 +18,12 @@ INKORA is an Android notes app for capturing everyday ideas and organising conne
 
 Get the latest Android release from the [GitHub Releases](https://github.com/irtizah07/inkora/releases) page.
 
-## Website
+## Links
 
-[irtizah07.github.io/inkora](https://irtizah07.github.io/inkora/)
-
-## Project
-
-- Repository: [github.com/irtizah07/inkora](https://github.com/irtizah07/inkora)
+- [Website](https://irtizah07.github.io/inkora/)
+- [GitHub Repository](https://github.com/irtizah07/inkora)
 - Developer: **IRTIZAH07**
 
 ---
 
-Made with care by **IRTIZAH07**.
+© 2026 IRTIZAH07. All rights reserved.
