@@ -1,4 +1,6 @@
-![INKORA — Notes App](assets/inkora-logo.svg)
+<p align="center">
+  <img src="assets/inkora-logo.svg" alt="INKORA — Notes App" width="420" />
+</p>
 
 # INKORA
 
