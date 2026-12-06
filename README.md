@@ -26,7 +26,7 @@ INKORA is an Android notes app for capturing everyday ideas and organising conne
 Get the latest version of INKORA for Android.
 
 <a href="https://github.com/irtizah07/inkora/releases">
-  <img src="https://img.shields.io/badge/Download%20for%20Android-242424?style=for-the-badge&logo=android&logoColor=white" alt="Download INKORA">
+  <img src="https://irtizah07.github.io/inkora/?utm_source=chatgpt.com" alt="Download INKORA">
 </a>
 
 <br><br>
