@@ -16,16 +16,33 @@ INKORA is an Android notes app for capturing everyday ideas and organising conne
 - **Pinned Notes** — Keep important notes easy to find.
 - **Light & Dark Themes** — Choose a comfortable appearance.
 
-## Download
 
-Get the latest Android release from the [GitHub Releases](https://github.com/irtizah07/inkora/releases) page.
+<div align="center">
 
-## Links
+## ↓ Download INKORA
 
-- [Website](https://irtizah07.github.io/inkora/)
-- [GitHub Repository](https://github.com/irtizah07/inkora)
-- Developer: **IRTIZAH07**
+**Ready to organise your thoughts?**
+
+Get the latest version of INKORA for Android.
+
+<a href="https://github.com/irtizah07/inkora/releases">
+  <img src="https://img.shields.io/badge/Download%20for%20Android-242424?style=for-the-badge&logo=android&logoColor=white" alt="Download INKORA">
+</a>
+
+<br><br>
+
+### Explore INKORA
+
+<a href="https://irtizah07.github.io/inkora/">Website</a>
+&nbsp; · &nbsp;
+<a href="https://github.com/irtizah07/inkora">GitHub Repository</a>
+
+<br>
 
 ---
 
-© 2026 IRTIZAH07. All rights reserved.
+**Designed & Developed by IRTIZAH07**
+
+<sub>© 2026 IRTIZAH07 · All rights reserved.</sub>
+
+</div>
